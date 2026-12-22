@@ -440,6 +440,7 @@ Hey friend! Help me out for a couple of ☕️
 
 # Government
   - [consul](https://github.com/consul/consul) - Open Government and E-Participation Web Software 🔥 ✅ 🚀
+  - [monitormamdani](https://github.com/NicolasMauro/monitormamdani) - Tracks a mayor's campaign promises with dated evidence and sources. 🔥 🚀
 
 # Github/Open Source
 - [24pullrequests](https://github.com/24pullrequests/24pullrequests) - 🎄 Giving back to open source for the holidays 🔥 ✅ 🚀
